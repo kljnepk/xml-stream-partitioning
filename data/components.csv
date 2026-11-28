@@ -1,0 +1,10 @@
+experiment,input,method,archive_bytes
+R016C,2 x 4 MiB windows within enwik9,plain_cm6m,3022706
+R016C,2 x 4 MiB windows within enwik9,sem_cm6m,2947819
+R016C,2 x 4 MiB windows within enwik9,plain_brotli11,2242285
+R015A,2 x 16 MiB windows within enwik9,plain_lzma9,8692856
+R015A,2 x 16 MiB windows within enwik9,sem_lzma9,8662528
+R015B,2 x 16 MiB windows within enwik9,plain_brotli11,8657626
+R015B,2 x 16 MiB windows within enwik9,sem_brotli11,8624276
+R015B,2 x 16 MiB windows within enwik9,plain_zstd19,8957413
+R015B,2 x 16 MiB windows within enwik9,sem_zstd19,8894310

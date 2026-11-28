@@ -1,0 +1,14 @@
+family,file,sha256,input_bytes,common_directory_bytes,raw_xz_bytes,six_xz_bytes,two_xz_bytes,raw_zstd3_bytes,raw_zstd19_bytes,byte_exact
+mediawiki,bgwiki-latest-pages-articles-shortened.xml,ad0484dd5f2e0d9e0b73bf346e5d90333d31c60d3eac5156bbca7dc695589b7d,486088,0,79748,88396,88204,111282,85489,True
+mediawiki,enwiki-table-markup.xml,f2e414f4819ed9bf6bbb80b2e44ae2b5a842746c12d6f6c39aedf46c936d09b1,251853,0,64032,64700,64192,76221,66584,True
+peppol,Allowance-example.xml,aa3df18eb8c634624637eb229891d989c5cfb7cd0d08894ff8e58c58f247ea5b,16136,0,2412,2784,2592,2899,2373,True
+peppol,Vat-category-S.xml,59f96ae9a77ed3eda4ac17f499994fbd1b050432edf3bb8c117d7f3bca8d5f95,12456,0,2032,2432,2240,2367,1999,True
+peppol,base-creditnote-correction.xml,08e0ad82e0dbe7e16d7533c01761843343a56954ea24881d0f7f1cce06f8879e,9462,0,1840,2212,2020,2061,1795,True
+peppol,base-example.xml,1b7cc3ff1834c8963f2c93f30f171b58002cbf0b2c52dc8765e7e83aebb9f7c9,9228,0,1780,2148,1956,2003,1744,True
+peppol,base-example_profile02.xml,97e9dd5fc1747a9a2447b38bae8d1de3317d2636714369bdd99ba7dd1fb0ee1a,9341,0,1856,2232,2040,2085,1823,True
+peppol,base-negative-inv-correction.xml,000781ee8cb7794a140bb1308f7f7a2c9ded3623571b4297aef38423971ab5a4,9412,0,1808,2184,1992,2043,1772,True
+peppol,sales-order-example.xml,cdb84e4ce1a770f6e4a8949dcbe37493bc37aeded5232b592a1a48feb221a504,9458,0,1904,2264,2072,2142,1864,True
+peppol,vat-category-E.xml,4f2f20de65a8c088bba6c43177c75b5066bf30f54b996bc1729a82097a6591db,5176,0,1328,1712,1520,1409,1259,True
+peppol,vat-category-O.xml,212c4eede960a775f8e79dca6cd6430e6f8c105560fbfdeaa03d5e6587eaa1ec,4907,0,1300,1680,1488,1382,1231,True
+peppol,vat-category-Z.xml,fed3f3f393591e1c628f2da4a3aa77e8c66e4ed8ed4368e18837782beab60daa,5092,0,1296,1680,1488,1374,1229,True
+peppol_batch,peppol-batch.bin,c23d9614ca325fa4d18c1958ed41896128d8842ae3eac3220e165812f5939f95,90668,327,4383,4831,4639,6155,4377,True

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Please cite this research software and its accompanying technical note when using the implementation
+  or results.
+type: software
+title: Reversible XML Stream Partitioning Before General-Purpose Compression
+authors:
+- family-names: Wyszyński
+  given-names: Piotr
+version: 0.1.0
+abstract: Empirical evaluation of a fixed six-stream XML transform with bzip2, Brotli and XZ, including
+  two-stream controls and transfer to other XML schemas.
+keywords:
+- lossless compression
+- XML
+- preprocessing
+- enwik9
