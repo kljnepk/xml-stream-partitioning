@@ -61,12 +61,21 @@ python3 reproduction/compare_backend.py brotli examples/entries.xml
 
 For the eight-file extension, obtain the versions and filenames in the transfer table. Verify each input SHA-256 first. Run the command on those files in table order. For the original XZ pair, supply the exact enwik9 file (1,000,000,000 B, SHA-256 `159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc`). The runner uses temporary disk-backed streams. Allow several GiB of temporary space and substantially more time and memory than for the small examples. The in-memory two-channel demonstration runs on inputs up to 10 MB. The other two full-corpus comparisons use the same commands with enwik9 as the argument. The package includes the historical bzip2, Brotli and XZ encoding and decoding routines. The size tables for smaller-window component comparisons are archived measurements. [Debian iso-codes](https://packages.debian.org/trixie/iso-codes) · [Debian shared-mime-info](https://packages.debian.org/trixie/shared-mime-info) · [enwik9 and benchmark context](https://mattmahoney.net/dc/text.html)
 
-The full enwik9 figures come from original iMac runs covering all three backends. End-to-end reference paths were subsequently exercised on small inputs. The later check repeated the two-path self-test, five malformed-header checks, and the eight-file transfer experiment. The benchmark counts complete archives. Encoder and decoder distribution sizes are outside the measurement.
-
-For the additional XML fixtures, point the script at checkouts of Gensim 4.3.3 and Peppol BIS Billing 3 at commit `38d693d71d28d813781323a6ca97324edcc4d239`. Install python-zstandard 0.25.0 (libzstd 1.5.7 for the recorded runs). Each XZ path uses preset 9 extreme. Direct Zstandard uses levels 3 and 19, one frame per input.
+To repeat the full run, set `corpus` to the unpacked input file. Check its SHA-256 against the digest above before comparing archive sizes. The commands below compress and decode that input with each backend.
 
 ```sh
-python3 reproduction/compare_sector_xml.py /path/to/gensim /path/to/peppol-bis-invoice-3
+corpus=/path/to/enwik9
+python3 reproduction/replay.py "$corpus"
+python3 reproduction/compare_backend.py bzip2 "$corpus"
+python3 reproduction/compare_backend.py brotli "$corpus"
+```
+
+The full enwik9 figures come from original iMac runs covering all three backends. End-to-end reference paths were subsequently exercised on small inputs. The later check repeated the two-path self-test, five malformed-header checks, and the eight-file transfer experiment. The benchmark counts complete archives. Encoder and decoder distribution sizes are outside the measurement.
+
+For the additional XML fixtures, point the script at checkouts of Gensim 4.3.3 and Peppol BIS Billing 3 at commit `38d693d71d28d813781323a6ca97324edcc4d239`. Set up the Python 3.12 virtual environment from the [README](README.md#try-it) for the pinned python-zstandard 0.25.0 dependency (libzstd 1.5.7 in the recorded runs). Each XZ path uses preset 9 extreme. Direct Zstandard uses levels 3 and 19, one frame per input.
+
+```sh
+.venv/bin/python reproduction/compare_sector_xml.py /path/to/gensim /path/to/peppol-bis-invoice-3
 ```
 
 [Measurement provenance, source versions and dataset credits](PROVENANCE.md)

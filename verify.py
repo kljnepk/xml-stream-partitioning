@@ -16,7 +16,9 @@ def require(condition, message):
 archives = read("enwik9.csv")
 sizes = {row["method"]: int(row["archive_bytes"]) for row in archives}
 require(all(row["historical_roundtrip_exact"] == "True" for row in archives), "Historical integrity flag")
-require(len({row["input_sha256"] for row in archives}) == 1, "Mismatched corpus")
+enwik9_sha256 = "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc"
+require({row["input_sha256"] for row in archives} == {enwik9_sha256}, "Unexpected enwik9 input digest")
+require(len(sizes) == len(archives), "Duplicate enwik9 method")
 require(all(int(row["input_bytes"]) == 1_000_000_000 for row in archives), "Unexpected input size")
 require(sizes["raw_xz9e"] - sizes["sem_xz9e"] == 2_184_108, "F018 XZ gain")
 require(sizes["plain_bz2"] - sizes["sem_bz2"] == 3_355_853, "R013D bzip2 gain")

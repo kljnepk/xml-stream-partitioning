@@ -2,6 +2,8 @@
 
 Piotr Wyszyński · Research software and technical note
 
+[![Verify research results on main](https://github.com/kljnepk/xml-stream-partitioning/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/kljnepk/xml-stream-partitioning/actions/workflows/verify.yml)
+
 On **enwik9**, the first 1,000,000,000 bytes of an English Wikipedia XML dump, a reversible six-stream preprocessor reduced the archive by **3,355,853 bytes with bzip2**, **2,827,363 with Brotli**, and **2,184,108 with XZ**. All three original runs reported recovery of the exact input bytes. This repository contains the reference encoders, decoders and recorded measurements. [Full technical note](STUDY.md)
 
 ![Archive savings on enwik9 with three backends and size changes on other XML inputs.](figures/xml-transfer.png)
@@ -25,7 +27,7 @@ python3 verify.py
 python3 reproduction/replay.py examples/entries.xml
 ```
 
-For all small tests, install `requirements.txt` in a virtual environment and put the Brotli CLI on PATH. The included GitHub Actions workflow runs the following check with these dependencies. The full-corpus, bzip2 and Brotli commands, original versions, data sources and input SHA-256 values are in the technical note. [Reproduction instructions](STUDY.md#reproduce-the-measurements) · [Experimental inputs](data/sector_inputs.csv)
+The full small-input test suite uses the dependencies in `requirements.txt` and the Brotli command-line tool. On macOS with Homebrew, run `brew install brotli`. On Debian or Ubuntu, run `sudo apt-get install brotli`. The included GitHub Actions workflow runs the following check with these dependencies. The full-corpus, bzip2 and Brotli commands, original versions, data sources and input SHA-256 values are in the technical note. [Reproduction instructions](STUDY.md#reproduce-the-measurements) · [Experimental inputs](data/sector_inputs.csv)
 
 ```sh
 python3 -m venv .venv
