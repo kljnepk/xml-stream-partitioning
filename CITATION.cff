@@ -6,7 +6,9 @@ title: Reversible XML Stream Partitioning Before General-Purpose Compression
 authors:
 - family-names: Wyszyński
   given-names: Piotr
+  orcid: "https://orcid.org/0009-0002-5311-5488"
 version: 0.1.0
+license: "MIT"
 repository-code: 'https://github.com/kljnepk/xml-stream-partitioning'
 abstract: Empirical evaluation of a fixed six-stream XML transform with bzip2, Brotli and XZ, including
   two-stream controls and transfer to other XML schemas.
