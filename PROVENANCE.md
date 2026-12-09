@@ -17,6 +17,6 @@ The enwik9 text is derived from an English Wikipedia dump distributed for a comp
 
 The additional market-oriented check used the two sub-1-MB compressed wiki fixtures in the Gensim 4.3.3 test data directory with “wiki” in their filenames and all ten direct XML children of the Peppol Billing rules examples directory. The largest compressed Gensim wiki fixture is outside this sample. Fixture selection, separate-file coding and a shared-directory batch are specified in the runner. Only measurements, checksums and reproduction code are included. [Gensim test fixtures](https://github.com/piskvorky/gensim/tree/4.3.3/gensim/test/test_data) · [Peppol specification examples](https://github.com/OpenPEPPOL/peppol-bis-invoice-3/tree/38d693d71d28d813781323a6ca97324edcc4d239/rules/examples)
 
-Piotr Wyszyński is credited for the research project. The repository packaging, English editorial work and verification tooling were prepared with AI assistance. The source datasets are obtained from their original providers.
+The underlying research is credited to Piotr Wyszyński. Repository packaging, English-language documentation and verification tooling were prepared separately from the original research records. Source datasets are obtained from their original providers.
 
 The README figure is generated from the versioned CSV files. To regenerate it with Matplotlib installed, run `python3 figures/plot.py` from the repository root. [Figure source](figures/plot.py)
